@@ -302,6 +302,9 @@ img {
 .skills__php {
   width: 55%;
 }
+.skills__python {
+  width: 40%;
+}
 .skills__img {
   border-radius: 0.5rem;
 }
